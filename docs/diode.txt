@@ -1,0 +1,8 @@
+A diode is a two-terminal semiconductor device that allows current to flow
+in only one direction, from anode to cathode. The forward voltage drop for a
+standard silicon diode is typically 0.6-0.7V. Zener diodes are designed to
+operate in reverse breakdown to provide voltage regulation. Schottky diodes
+have a lower forward voltage drop (0.2-0.3V) and faster switching speed than
+standard silicon diodes, making them useful in high-frequency rectification
+and power efficiency applications. Diodes can fail as either a short circuit
+(most common failure mode) or an open circuit.

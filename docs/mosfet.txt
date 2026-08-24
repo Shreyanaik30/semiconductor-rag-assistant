@@ -1,0 +1,8 @@
+A MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor) is a type of
+transistor used for switching and amplifying electronic signals. It has three
+terminals: gate, source, and drain. The gate voltage controls current flow
+between source and drain. N-channel MOSFETs conduct when gate voltage is
+positive relative to the source. Power MOSFETs are commonly used in switching
+power supplies due to their fast switching speed and low on-resistance (RDS-on).
+Key failure modes include gate oxide breakdown from electrostatic discharge (ESD)
+and thermal runaway from excessive power dissipation.

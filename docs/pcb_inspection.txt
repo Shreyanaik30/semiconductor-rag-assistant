@@ -1,0 +1,9 @@
+Automated optical inspection (AOI) is used in PCB manufacturing to detect
+defects such as solder bridges, missing components, misaligned components,
+and insufficient solder. Common defect categories include: tombstoning (a
+component lifting on one end during reflow soldering), solder bridging
+(unwanted solder connection between adjacent pads), and cold solder joints
+(dull, cracked appearance indicating a weak mechanical/electrical connection).
+Vision-based inspection systems typically flag anomalies by comparing captured
+images against a golden reference board or using trained defect-detection
+models.
